@@ -7,7 +7,7 @@ Indice de contenidos
 * Pruebas preliminares
 
 **Sistema de reconocimiento de la actividad física**
-* Estado del arte
+* [Estado del arte](https://github.com/frank-britto/PDB1_Grupo08/wiki/Estado-del-arte) 
 * Desarrollo
 * Pruebas preliminares
 
