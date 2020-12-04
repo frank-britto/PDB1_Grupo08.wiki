@@ -1,1 +1,3 @@
-Welcome to the PDB1_Grupo08 wiki!
+*Resultado final de cada módulo del proyecto
+*Integración final del proyecto
+*Pruebas preliminares en conjunto
