@@ -13,8 +13,8 @@ Indice de contenidos
 * Pruebas preliminares
 
 **Gamificación**
-* DAS21
 * Técnicas de gamificación
+
 
 **Aplicación móvil**
 * Vista general
