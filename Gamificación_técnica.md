@@ -9,6 +9,12 @@ Los puntos abordados en la aplicación desarrollada en este proyecto serán los 
 
 ### Puntos
 
-Los puntos son elementos básicos en [juegos](https://www.youtube.com/watch?v=ZPQgoI7KcoE) y aplicaciones [gamificadas](https://www.facebook.com/watch/?v=439731690032557). Por lo general, son recompensas por el logro exitoso de una actividad dentro del entorno y sirve para representar numéricamente el progreso del participante o jugador. Uno de los objetivos más importantes es el de proporcionar retroalimentación. En la presenta aplicación, se clasifican los puntos por tipos para diferencias las distintas áreas de progreso. Por ejemplo, al realizar ejercicios, por completar un cuestionario, por actualizar su información, y demás.
+Los puntos son elementos básicos en juegos y aplicaciones gamificadas. Por lo general, son recompensas por el logro exitoso de una actividad dentro del entorno y sirve para representar numéricamente el progreso del participante o jugador. Uno de los objetivos más importantes es el de proporcionar retroalimentación. Un ejemplo conocido sería [Candy Crush](https://www.youtube.com/watch?v=ZPQgoI7KcoE). En la presente aplicación, se clasifican los puntos por tipos para diferencias las distintas áreas de progreso. Por ejemplo, al realizar ejercicios, por completar un cuestionario, por actualizar su información, y demás. 
+
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/Puntos%20(1).png)
+
+### Insignias
+
+Las insignias se definen como **representaciones visuales de logros**. Es posible obtenerlas y recolectarlas dentro del entorno. Uno de sus objetivos es el de confirmar los logros de los participantes, **simbolizando sus méritos** y mostrando visiblemente las metas que ha alcanzado, o el *nivel* que posee debido a su progreso. Al igual que los puntos, las insignias también proporcionan retroalimentación respecto al desempeño de los jugadores. La aplicación [SleepTown](https://sleeptown.seekrtech.com/) ejemplifica de manera única este concepto. En la presenta aplicación, las insignias se obtendrán de acuerdo a la continuidad del paciente con la aplicación. De este modo, se pretende definir el desempeño en función de la realización de los ejercicios asignados para el paciente.
 
 
