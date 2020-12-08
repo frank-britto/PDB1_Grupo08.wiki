@@ -13,7 +13,7 @@ Indice de contenidos
 * Pruebas preliminares
 
 **Gamificación**
-* Técnicas de gamificación
+* [Técnicas de gamificación](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamificaci%C3%B3n_t%C3%A9cnica)
 
 
 **Aplicación móvil**
