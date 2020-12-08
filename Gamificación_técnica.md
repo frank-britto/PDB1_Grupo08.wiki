@@ -23,6 +23,8 @@ Las insignias se definen como **representaciones visuales de logros**. Es posibl
 
 Los gráficos de rendimiento usualmente se utilizan en juegos de simulación o estrategia, especialmente los juegos de [deporte](https://www.google.com/search?q=FIFA+game+dashboard&hl=es-419&sxsrf=ALeKk02d2IghjvZJZFoScu1KLRvuPtIiqQ:1607411891681&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjxv772673tAhX3ErkGHTFoBk8Q_AUoAXoECAcQAw&biw=767&bih=655#imgrc=K2E3w43ASwnbaM&imgdii=hJ-YzQ7Ef2Vs8M). Estos gráficos proporcionan información sobre el rendimiento de los jugadores en comparación con su rendimiento anterior durante el juego. Al mostrar gráficamente el rendimiento del jugador durante un periodo fijo, se **enfocan en las mejoras**. En la presente aplicación, los gráficos de rendimiento se evidenciarán en la sección *Progreso del usuario*, donde será posible visualizar la frecuencia cardiaca, frecuencia respiratoria y saturación de oxígeno respecto al tiempo, además del tiempo de recuperación en función de las sesiones realizadas. En este caso, los gráficos serán solo indicadores visuales de tendencia. Es decir, no incluirán datos numéricos.
 
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/Rendimiento%20(1).png)
+
 El presente análisis se baso en las siguientes referencias bibliográficas:
 
 [1] M. Sailer, J. U. Hense, S. K. Mayr, and H. Mandl, “How gamification motivates: An experimental study of the effects of specific game design elements on psychological need satisfaction,” Comput. Human Behav., vol. 69, pp. 371–380, Apr. 2017, doi: 10.1016/j.chb.2016.12.033
