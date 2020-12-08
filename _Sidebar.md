@@ -1,7 +1,8 @@
 Indice de contenidos
 
 **Pulsioxímetro digital**
-* [Diseño](https://github.com/frank-britto/PDB1_Grupo08/wiki/Dise%C3%B1o)
+* [Boceto](https://github.com/frank-britto/PDB1_Grupo08/wiki/Dise%C3%B1o)
+* Diseño
 * Lista de materiales
 * Fabricación
 * Pruebas preliminares
