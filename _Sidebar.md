@@ -5,7 +5,7 @@ Indice de contenidos
 * Diseño
 * Lista de materiales
 * Fabricación
-* Pruebas preliminares
+* [Pruebas preliminares](https://github.com/frank-britto/PDB1_Grupo08/wiki/Pruebas-preliminares_Hardware)
 
 **Sistema de reconocimiento de la actividad física**
 * [Estado del arte](https://github.com/frank-britto/PDB1_Grupo08/wiki/Estado-del-arte) 
