@@ -1,5 +1,3 @@
-Indice de contenidos
-
 **Pulsioxímetro digital**
 * [Marco teórico](https://github.com/frank-britto/PDB1_Grupo08/wiki/Dise%C3%B1o)
 * Diseño
