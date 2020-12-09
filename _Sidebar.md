@@ -1,4 +1,4 @@
-**Pulsioxímetro digital**
+**Variables fisiológicas**
 * [Marco teórico](https://github.com/frank-britto/PDB1_Grupo08/wiki/Marco-te%C3%B3rico)
 * Diseño
 * Lista de materiales
