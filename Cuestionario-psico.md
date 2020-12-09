@@ -11,5 +11,6 @@ La repetición por intervalos de un cuestionario (e.g. cuestionarios de seguimie
 La siguiente imagen muestra un contraste entre un cuestionario optimizado para *smartphone* y uno no optimizado.
 
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/cuestionario.PNG)
+##### Ejemplo de un cuestionario optimizado (derecha) y uno no optimizado (izquierda). Recuperado de C. Antoun, J. Katz, J. Argueta, and L. Wang, “Design heuristics for effective smartphone questionnaires,” Soc. Sci. Comput. Rev., vol. 36, no. 5, pp. 557–574, 2018
 
 En consecuencia, se considerarán los siguientes criterios de diseño para adaptar el cuestionario [DASS21](https://maic.qld.gov.au/wp-content/uploads/2016/07/DASS-21.pdf) para la aplicación.
