@@ -18,7 +18,7 @@ Indice de contenidos
 
 
 **Aplicación móvil**
-* Vista general
+* Desarrollo
 * Base de datos
 
 
