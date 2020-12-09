@@ -18,7 +18,7 @@ Indice de contenidos
 
 
 **Aplicación móvil**
-* Desarrollo
-* Base de datos
+* [Desarrollo de la app](https://github.com/frank-britto/PDB1_Grupo08/wiki/Base-de-datos)
+
 
 
