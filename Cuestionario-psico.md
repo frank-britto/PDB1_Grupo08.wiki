@@ -19,7 +19,7 @@ Del mismo estudio, se concluye que los modos más efectivos de pregunta son **Si
 
 Para el presente proyecto, la presentación del cuestionario [DASS21](https://maic.qld.gov.au/wp-content/uploads/2016/07/DASS-21.pdf) se realizará mediante *single-choice questions* utilizando *radiobuttons*, mostrando entre 3 y 4 ítems por pantalla
 
-
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/DAS21%20(1).png)
 
 El presente análisis se realizó de acuerdo a la siguiente bibliografía:
 
