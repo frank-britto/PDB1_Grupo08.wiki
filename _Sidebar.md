@@ -17,7 +17,7 @@
 
 **Aplicación móvil**
 * [Base de datos](https://github.com/frank-britto/PDB1_Grupo08/wiki/Base-de-datos)
-* [Desarrollo de la app]
+* [Desarrollo de la app](https://github.com/frank-britto/PDB1_Grupo08/wiki/Dise%C3%B1o-de-la-aplicaci%C3%B3n-m%C3%B3vil)
 
 
 
