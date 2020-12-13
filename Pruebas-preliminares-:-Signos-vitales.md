@@ -8,10 +8,11 @@ Posteriormente, se planteó el uso de un [termistor NTC 103](https://www.murata.
 
 ##### Implementación del hardware
 
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/arduino_test_NTC%20(1).png)
 
 ##### Código de prueba
 
-
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/test_code%20(1)%20(1).png)
 
 
 
