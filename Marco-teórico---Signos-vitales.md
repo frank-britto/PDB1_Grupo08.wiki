@@ -10,9 +10,9 @@ El principio físico detrás del pulsioxímetro convencional es la [foto-pletism
 
 Las siguiente imágenes ejemplifican el módulo que se desea desarrollar para el presente proyecto.
 
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/ear_oximeter.PNG)
 
-
-##### Pulsioxímetro en el lóbulo de la oreja. Imágenes recuperadas de https://www.hackster.io/aditi/aditi-affordable-diagnostic-thermal-incubator-236ef5 (izquierda), http://shavini.georgetown.domains/pulseoxi.html / https://pexdesign.de/en/pulse-oximeter-en/(derecha)
+##### Pulsioxímetro en el lóbulo de la oreja. Imágenes recuperadas de https://www.hackster.io/aditi/aditi-affordable-diagnostic-thermal-incubator-236ef5 (izquierda), http://shavini.georgetown.domains/pulseoxi.html / https://pexdesign.de/en/pulse-oximeter-en/ (derecha)
 
 #### Frecuencia respiratoria
 
