@@ -7,12 +7,8 @@ Al inicio, se planteó el uso de un [sensor LM35](https://www.ti.com/lit/ds/syml
 Posteriormente, se planteó el uso de un [termistor NTC 103](https://www.murata.com/~/media/webrenewal/support/library/catalog/products/thermistor/ntc/r44e.ashx) de 10kΩ. Para la prueba, se colocó plástico frente al mismo y se acomodó a 1 cm de la boca. Luego, se realizaron 10 respiraciones de intensidad media-baja. La captura de datos se realizó mediante un Arduino UNO.
 
 ##### Implementación del hardware
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/arduino_test.PNG)
 
-![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/arduino_test_NTC%20(1).png)
-
-##### Código de prueba
-
-![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/test_code%20(1)%20(1).png)
-
-
+#### Resultado
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/prueba1.png)
 
