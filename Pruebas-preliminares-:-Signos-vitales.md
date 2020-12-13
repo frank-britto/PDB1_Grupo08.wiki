@@ -12,10 +12,6 @@ Posteriormente, se planteó el uso de un [termistor NTC 103](https://www.murata.
 ##### Resultado
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/prueba1.png)
 
-Para su mejor visualización, los resultados obtenidos se exportaron a un *spreadsheet* de Excel.
-
-![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/excel2.png)
-
 #### Frecuencia respiratoria: sensor de sonido
 
 Para estimar la frecuencia respiratoria, se busca que la detección de un sonido por parte del sensor LM393 coincida con un aumento de temperatura medido por el termistor. De esta forma, se estaría detectando una espiración del paciente. 
@@ -24,6 +20,10 @@ Como prueba, se instaló el sensor con un pin a GND, uno a la alimentación del 
 
 ##### Resultado
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/lm393.PNG)
+
+Para su mejor visualización, los resultados obtenidos se exportaron a un *spreadsheet* de Excel.
+
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/excel2.png)
 
 #### Pulsioximetría: sensor MAX30100
 
