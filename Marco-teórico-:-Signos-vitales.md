@@ -20,10 +20,11 @@ Como alternativas para la medición de la frecuencia respiratoria, se encuentran
 
 * Respecto al sensor de temperatura, se plantea obtener los cambios de temperatura correspondientes a la inspiración y espiración mediante el uso de un termistor. La presente técnica se basa en el sistema elaborado por ([Patel, et al., 2015](https://ui.adsabs.harvard.edu/abs/2015AIPC.1665f0007P/abstract)) y busca obtener una gráfica similar a la que se presenta a continuación.
 
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/temperature%20(1).png)
 
 ##### Recuperado de https://ui.adsabs.harvard.edu/abs/2015AIPC.1665f0007P/abstract
 
-
+* Respecto al sensor de sonido, se plantea utilizar el sensor de sonido LM393 y ajustar su sensibilidad para la detección del sonido realizado por una espiración. La presente medida se acoplará a los cambios de temperatura medidos por el termistor para estimar con mayor precisión la frecuencia respiratoria.
 
 
 
