@@ -4,7 +4,7 @@ Al inicio, se planteó el uso de un [sensor LM35](https://www.ti.com/lit/ds/syml
 
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/LM35.png)
 
-Posteriormente, se planteó el uso de un termistor NTC 103 de 10kΩ. Para la prueba, se colocó plástico frente al mismo y se acomodó a 1 cm de la boca. Luego, se realizaron 10 respiraciones de intensidad media-baja. La captura de datos se realizó mediante un Arduino UNO.
+Posteriormente, se planteó el uso de un [termistor NTC 103](https://www.murata.com/~/media/webrenewal/support/library/catalog/products/thermistor/ntc/r44e.ashx) de 10kΩ. Para la prueba, se colocó plástico frente al mismo y se acomodó a 1 cm de la boca. Luego, se realizaron 10 respiraciones de intensidad media-baja. La captura de datos se realizó mediante un Arduino UNO.
 
 ##### Implementación del hardware
 
