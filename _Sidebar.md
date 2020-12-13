@@ -6,6 +6,7 @@
 * [Pruebas preliminares](https://github.com/frank-britto/PDB1_Grupo08/wiki/Pruebas-preliminares_Hardware)
 
 **Sistema de reconocimiento de la actividad física**
+* [Marco teórico] (https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamificaci%C3%B3n-durante-la-actividad-f%C3%ADsica)
 * [Estado del arte](https://github.com/frank-britto/PDB1_Grupo08/wiki/Estado-del-arte) 
 * Desarrollo
 * Pruebas preliminares
