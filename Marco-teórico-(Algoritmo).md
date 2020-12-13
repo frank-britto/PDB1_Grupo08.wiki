@@ -21,6 +21,15 @@ En la tabla que se muestra a continuación se resumen los factores predictivos d
 |   | Percepción sobre la habilidad para completar la terapia  |   |   |   |
 ##### Tabla elaborada a partir de la revisión sistemática presentada en [3]
 
+En base a la cantidad de evidencia disponible, el presente proyecto considerará los siguientes factores predictivos como criterio de diseño:
+* Percepciones respecto a la habilidad individual para poder ejecutar los ejercicios
+* Motivación personal
+* Intención de adherencia
+* Percepción respecto al apoyo del fisioterapeuta
+* Apoyo social
+
+**Actualización:** por recomendación del equipo de trabajo, se considerará como criterio de diseño el **número de ejercicios** realizados por el paciente durante cada rutina.
+
 El presente análisis se basó en la siguiente bibliografía:
 
 [1] A. Khakpour and R. Colomo-Palacios, "Convergence of Gamification and Machine Learning: A Systematic Literature Review", Technology, Knowledge and Learning, 2020. Available: 10.1007/s10758-020-09456-4 [Accessed 13 December 2020].
