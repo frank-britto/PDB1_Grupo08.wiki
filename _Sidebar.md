@@ -3,7 +3,7 @@
 * Diseño
 * Lista de materiales
 * Fabricación
-* [Pruebas preliminares](https://github.com/frank-britto/PDB1_Grupo08/wiki/Pruebas-preliminares_Hardware)
+* [Pruebas preliminares](https://github.com/frank-britto/PDB1_Grupo08/wiki/Pruebas-preliminares-:-Signos-vitales)
 
 **Sistema de reconocimiento de la actividad física**
 * [Marco teórico](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamificaci%C3%B3n-durante-la-actividad-f%C3%ADsica)
