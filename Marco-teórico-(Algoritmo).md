@@ -13,13 +13,8 @@ Los ejemplos presentados resumen las dos aplicaciones en las que el presente pro
 En la tabla que se muestra a continuación se resumen los factores predictivos de la adherencia del paciente al programa de rehabilitación, clasificado según proponen Essery, et al (2016)
 
 
-|  Percepción de la enfermedad|  Percepción sobre la terapia | Motivación  |  Estrés  | Apoyo social  |
-|---|---|---|---|---|
-| Percepción del estado de salud persona  | Número de ejercicios  | Intención de completar la terapia  | Experiencias pasadas negativas  | Percepción del apoyo por parte del fisioterapeuta |
-| Percepción de la severidad de la enfermedad  | Resultados esperados (expectativas)  | Motivación personal  |   | Apoyo de amigos y familia  |
-|   | Facilidad para realizar la terapia física  | Nivel de actividad física antes de la enfermedad  |   |   |
-|   | Percepción sobre la habilidad para completar la terapia  |   |   |   |
-##### Tabla elaborada a partir de la revisión sistemática presentada en [3]
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/factores_predictivos.PNG)
+##### Tabla recuperada de R. Essery, A. Geraghty, S. Kirby and L. Yardley, "Predictors of adherence to home-based physical therapies: a systematic review", Disability and Rehabilitation
 
 En base a la cantidad de evidencia disponible, el presente proyecto considerará los siguientes factores predictivos como criterio de diseño:
 * Percepciones respecto a la habilidad individual para poder ejecutar los ejercicios
