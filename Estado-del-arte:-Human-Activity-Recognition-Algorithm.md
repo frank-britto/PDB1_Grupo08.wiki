@@ -2,7 +2,7 @@
 **Sense** es una herramienta desarrollada por la empresa [TwentyBN](https://20bn.com/) que utiliza redes neuronales para el reconocimiento de actividades de una forma optimizada. Comprende las siguientes aplicaciones dentro de su interfaz:
 * Reconocimiento de gestos: reconoce más de 50 gestos predeterminados
 * Reconocimiento de la actividad física: reconoce más de 50 ejercicios, indicando el grado de similitud respecto a la **ejecución correcta**
-* Estimación del [MET](https://www.hsph.harvard.edu/nutritionsource/staying-active/) y de las calorías total durante el ejercicio
+* Estimación del [MET](https://www.hsph.harvard.edu/nutritionsource/staying-active/) y de las calorías totales durante el ejercicio
 
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/fitness%20tracking.gif)
 
