@@ -1,5 +1,5 @@
 **Variables fisiológicas**
-* [Marco teórico](https://github.com/frank-britto/PDB1_Grupo08/wiki/Marco-te%C3%B3rico)
+* [Marco teórico](https://github.com/frank-britto/PDB1_Grupo08/wiki/Marco-te%C3%B3rico-:-Signos-vitales)
 * [Diseño](https://github.com/frank-britto/PDB1_Grupo08/wiki/Dise%C3%B1o:-Hardware)
 * Lista de materiales
 * Fabricación
@@ -7,13 +7,13 @@
 
 **Sistema de reconocimiento de la actividad física**
 * [Marco teórico](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamificaci%C3%B3n-durante-la-actividad-f%C3%ADsica)
-* [Estado del arte](https://github.com/frank-britto/PDB1_Grupo08/wiki/Estado-del-arte) 
+* [Estado del arte](https://github.com/frank-britto/PDB1_Grupo08/wiki/Estado-del-arte:-Human-Activity-Recognition-Algorithm) 
 * Desarrollo
 * Pruebas preliminares
 
 **Gamificación**
-* [Técnicas de gamificación](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamificaci%C3%B3n_t%C3%A9cnica)
-* [Cuestionario psicológico](https://github.com/frank-britto/PDB1_Grupo08/wiki/Cuestionario-psico)
+* [Técnicas de gamificación](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamificaci%C3%B3n-de-la-aplicaci%C3%B3n-m%C3%B3vil)
+* [Cuestionario psicológico](https://github.com/frank-britto/PDB1_Grupo08/wiki/Cuestionario-psicol%C3%B3gico)
 
 
 **Aplicación móvil**
