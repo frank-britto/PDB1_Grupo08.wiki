@@ -8,7 +8,7 @@
 **Sistema de reconocimiento de la actividad física**
 * [Marco teórico](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamificaci%C3%B3n-durante-la-actividad-f%C3%ADsica)
 * [Estado del arte](https://github.com/frank-britto/PDB1_Grupo08/wiki/Estado-del-arte:-Human-Activity-Recognition-Algorithm) 
-* Desarrollo
+* [Desarrollo](https://github.com/frank-britto/PDB1_Grupo08/wiki/Desarrollo-:-Human-Activity-Recognition)
 * Pruebas preliminares
 
 **Gamificación**
