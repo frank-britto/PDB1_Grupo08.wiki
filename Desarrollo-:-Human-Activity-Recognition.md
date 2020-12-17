@@ -13,4 +13,33 @@ Se propone aprovechar el modelo pre entrenado que ofrece el algoritmo Sense para
 La presente alternativa funcionaría de acuerdo al siguiente diagrama.
 
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/Alternativa%201.PNG)
+
+En el repositorio de [Sense](https://github.com/TwentyBN/sense) se encuentra dos aplicaciones de la red neuronales diseñadas para dispositivos iOS. Por tanto, comenzamos revisando si alguna de dichas aplicaciones contenía al menos un ejercicio presente en la guía de rehabilitación física en la que se basa el presente proyecto (ver [aquí](https://www.researchgate.net/publication/342313532_Protocolos_y_Recomendaciones_de_Medicina_Fisica_y_Rehabilitacion_para_Pacientes_con_COVID-19)). Revisando en [video de prueba](https://drive.google.com/file/d/1f1y0wg7Y1kpSBwKSEFx1TDoD5lGA8DtQ/view) que se encuentra en el repositorio, no se encontró coincidencia. Por lo tanto, se decidió aprovechar el modelo pre entrenado que presenta Sense y utilizar videos de Youtube, Vimeo y videos grabados por los integrantes, previamente aprobados por los especialistas en rehabilitación que asesoraron este proyecto, para generar una aplicación que identifique si el usuario está realizando de manera correcta o no los ejercicios físicos de acuerdo a su rutina.
+
+**Elección y pre procesamiento de los videos**
+
+De la guía de rehabilitación física de pacientes post COVID-19 mencionada anteriormente, se seleccionaron los siguientes ejercicios para las pruebas preliminares del algoritmo.
+
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/ejercicios_prueba_concepto.PNG)
+
+##### Figuras recuperadas de https://www.researchgate.net/publication/342313532_Protocolos_y_Recomendaciones_de_Medicina_Fisica_y_Rehabilitacion_para_Pacientes_con_COVID-19
+
+¿Cómo se seleccionaron los videos?
+
+De acuerdo al repositorio de Sense, se debe generar una carpeta que presenta la siguiente estructura.
+
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/pre_procesamiento%20videos.PNG)
+
+##### Figura recuperada del repositorio oficial de Sense
+
+Se crearon tres carpetas, cuyo contenido incluye:
+* **Primera carpeta:** orientada a la creación de un algoritmo especializado en la detección de la flexión de la rodilla
+* **Segunda carpeta:** orientada a la creación de un algoritmo especializado en la detección de la rotación cervical
+* **Tercera carpeta:** orientada a la creación de un algoritmo que pueda discernir cuando el paciente está realizando los ejercicios anteriores
+
+Las tres carpetas pueden descargarse en el siguiente enlace a Google Drive: https://drive.google.com/drive/folders/1UnaLQercbV2BafoT1gXd00lwLq7i5rqT?usp=sharing
+
+**Entrenamiento de la red neuronal**
+
+
   
