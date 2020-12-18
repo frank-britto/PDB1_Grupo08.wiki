@@ -24,7 +24,12 @@ De la guía de rehabilitación física de pacientes post COVID-19 mencionada ant
 
 ##### Figuras recuperadas de https://www.researchgate.net/publication/342313532_Protocolos_y_Recomendaciones_de_Medicina_Fisica_y_Rehabilitacion_para_Pacientes_con_COVID-19
 
-¿Cómo se seleccionaron los videos?
+Se seleccionaron 20 videos por cada tipo de ejercicio. A continuación se enlistan los criterios de inclusión y post edición de los videos:
+* Duración de entre 10 y 15 segundos
+* Fondo estático (i.e) que no exista interferencia entre la cámara y la persona realizando el ejercicio. Idealmente, se realizaría con un fondo de color (e.g una pared)
+* Calidad:
+* Sin efectos especiales o texto 
+* La ejecución de los ejercicios debe ser similar entre los videos. Se intenta que tanto la postura como la velocidad y el gesto técnico guarden relación entre sí
 
 De acuerdo al repositorio de Sense, se debe generar una carpeta que presenta la siguiente estructura.
 
