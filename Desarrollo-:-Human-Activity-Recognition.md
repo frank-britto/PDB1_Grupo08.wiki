@@ -46,5 +46,8 @@ Las tres carpetas pueden descargarse en el siguiente enlace a Google Drive: http
 
 **Entrenamiento de la red neuronal**
 
+Los detalles para el entrenamiento de la red neuronal pueden encontrarse en el siguiente enlace a Google Colab: https://colab.research.google.com/drive/1IQM_mssD4G0Up5b_nO2q0HqKIDA3gW_l?usp=sharing
+
+#### Alternativa N°2. Reconocimiento de gestos y posturas utilizando Open Pose
 
   
