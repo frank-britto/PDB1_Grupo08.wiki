@@ -1,4 +1,4 @@
-#### Comparación del estado del arte
+### Comparación del estado del arte
 |   Algoritmo  |   Ventaja  |  Desventaja   |     
 |  ---   | ---    | ---    |  
 |  Sense   |  Posibilidad de personalización gracias a su modelo pre entrenado. Open source. Latencia mínima  |  Algoritmo de "fitness tracking": no está optimizado para ejercicios de rehabilitación  |     
@@ -6,7 +6,7 @@
 |   Physio Pose  |  Permite comparar dos videos. Optimizado para un ejercicio de rehabilitación en particular: **extensión de rodilla** (sentado)  |  No está optimizado para su uso en tiempo real. Latencia moderada   |     
 |   Physiotools  |  Videos diseñados para su fácil entendimiento, para que el paciente pueda seguirlos. La interfaz es *user-friendly*   |  Software de paga. La interacción con el paciente es unilateral (i.e) el paciente solo observa el video. La retroalimentación depende del fisioterapeuta presente en la sesión   |   
 
-#### Alternativa N°1. Adaptación del algoritmo Sense
+### Alternativa N°1. Adaptación del algoritmo Sense
 
 Se propone aprovechar el modelo pre entrenado que ofrece el algoritmo Sense para entrenar un módulo similar que sea capaz de reconocer los ejercicios que realiza el paciente y determinar la similitud que existe respecto a un video de referencia. Dicho video sería la correcta ejecución del ejercicio, previamente aprobado por el fisioterapista, o enviado por el mismo.
 
@@ -48,6 +48,6 @@ Las tres carpetas pueden descargarse en el siguiente enlace a Google Drive: http
 
 Los detalles para el entrenamiento de la red neuronal pueden encontrarse en el siguiente enlace a Google Colab: https://colab.research.google.com/drive/1IQM_mssD4G0Up5b_nO2q0HqKIDA3gW_l?usp=sharing
 
-#### Alternativa N°2. Reconocimiento de gestos y posturas utilizando Open Pose
+### Alternativa N°2. Reconocimiento de gestos y posturas utilizando Open Pose
 
   
