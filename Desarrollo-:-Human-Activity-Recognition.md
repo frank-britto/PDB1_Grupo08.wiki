@@ -24,12 +24,7 @@ De la guía de rehabilitación física de pacientes post COVID-19 mencionada ant
 
 ##### Figuras recuperadas de https://www.researchgate.net/publication/342313532_Protocolos_y_Recomendaciones_de_Medicina_Fisica_y_Rehabilitacion_para_Pacientes_con_COVID-19
 
-Se seleccionaron 20 videos por cada tipo de ejercicio. A continuación se enlistan los criterios de inclusión y post edición de los videos:
-* Duración de entre 10 y 15 segundos
-* Fondo estático (i.e) que no exista interferencia entre la cámara y la persona realizando el ejercicio. Idealmente, se realizaría con un fondo de color (e.g una pared)
-* Calidad:
-* Sin efectos especiales o texto 
-* La ejecución de los ejercicios debe ser similar entre los videos. Se intenta que tanto la postura como la velocidad y el gesto técnico guarden relación entre sí
+Selección de videos
 
 De acuerdo al repositorio de Sense, se debe generar una carpeta que presenta la siguiente estructura.
 
@@ -37,10 +32,7 @@ De acuerdo al repositorio de Sense, se debe generar una carpeta que presenta la 
 
 ##### Figura recuperada del repositorio oficial de Sense
 
-Se crearon tres carpetas, cuyo contenido incluye:
-* **Primera carpeta:** orientada a la creación de un algoritmo especializado en la detección de la flexión de la rodilla
-* **Segunda carpeta:** orientada a la creación de un algoritmo especializado en la detección de la rotación cervical
-* **Tercera carpeta:** orientada a la creación de un algoritmo que pueda discernir cuando el paciente está realizando los ejercicios anteriores
+Contenido de cada carpeta
 
 Las tres carpetas pueden descargarse en el siguiente enlace a Google Drive: https://drive.google.com/drive/folders/1UnaLQercbV2BafoT1gXd00lwLq7i5rqT?usp=sharing
 
