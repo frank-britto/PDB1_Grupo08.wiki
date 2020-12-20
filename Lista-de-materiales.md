@@ -20,7 +20,7 @@ A continuación se detalla la lista de materiales junto al precio al cual fue ad
 |       Paquete de resistencias       |     1      |         2         |
 
 **Materiales para el *case***
-|      Material        |    Precio       |         Cantidad         |
+|      Material        |    Precio (s/.)       |         Cantidad         |
 |     ---         |     ---      |         ---         |
 |       Cobre flexible con recubrimiento aislante       |     5      |   1               |
 |       Soporte de mascarilla facial       |     2      |          1        |
