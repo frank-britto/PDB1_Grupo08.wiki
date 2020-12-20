@@ -13,7 +13,12 @@ En base al siguiente [enlace](https://www.teachmemicro.com/max30100-arduino-hear
 
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/details.PNG)
 
+Se presenta el siguiente diagrama que contiene todos los componentes utilizados en el proyecto.
+
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/diagrama_pictorico.png)
+
 ### Código en Arduino
 
 Se implementó la FSM que puede observarse en la imagen a continuación.
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/fsm.png)
+
