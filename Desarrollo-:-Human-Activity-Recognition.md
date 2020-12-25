@@ -24,17 +24,19 @@ De la guía de rehabilitación física de pacientes post COVID-19 mencionada ant
 
 ##### Figuras recuperadas de https://www.researchgate.net/publication/342313532_Protocolos_y_Recomendaciones_de_Medicina_Fisica_y_Rehabilitacion_para_Pacientes_con_COVID-19
 
-Selección de videos
+Se seleccionaron videos de Youtube, Vimeo y grabaciones propias. Además, se consideraron los videos de la [Fundación del Pulmón del Reino Unido](https://www.blf.org.uk/support-for-you/keep-active/exercise-video) y el [Instituo Guttmann](https://www.guttmann.com/) por recomendación de las asesoras del proyecto. De dichas fuentes, se extrajeron videos y, después de validarlos con especialistas en fisioterapia, se consiguieron **3 videos** para **Rotación Cervical** y **12 videos** para **Extensión de rodilla**. 
 
-De acuerdo al repositorio de Sense, se debe generar una carpeta que presenta la siguiente estructura.
+De acuerdo al repositorio de Sense, para poder utilizar el modelo pre-entrenado, se debe generar una carpeta que presenta la siguiente estructura.
 
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/pre_procesamiento%20videos.PNG)
 
 ##### Figura recuperada del repositorio oficial de Sense
 
-Contenido de cada carpeta
+**Rotación cervical:** se utilizaron 2 videos para *videos_train* y 1 video para *videos_valid*
 
-Las tres carpetas pueden descargarse en el siguiente enlace a Google Drive: https://drive.google.com/drive/folders/1UnaLQercbV2BafoT1gXd00lwLq7i5rqT?usp=sharing
+**Extensión de rodilla:** se utilizaron 8 videos para *videos_train* y 4 videos para *videos_valid*
+
+Las carpetas pueden descargarse en el siguiente enlace a Google Drive: https://drive.google.com/drive/folders/1UnaLQercbV2BafoT1gXd00lwLq7i5rqT?usp=sharing
 
 **Entrenamiento de la red neuronal**
 
