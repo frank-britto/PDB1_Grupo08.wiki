@@ -49,3 +49,7 @@ Se propone modificar el algoritmo Open Pose para su funcionamiento con Tensorflo
 La presente alternativa funcionaría de acuerdo al siguiente diagrama.
 
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/diagrama_open_pose.PNG)
+
+El código utilizado en esta sección puede encontrarse en PDB1_Grupo/Algoritmo/tf-pose-estimation/demo.py. Para familiarizarse con las librerías, se procedió a realizar una prueba de concepto con una foto ('bautista.jpg') y a obtener los *keypoints* como pixeles de la imagen.
+
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/open_pose_proof.PNG)
