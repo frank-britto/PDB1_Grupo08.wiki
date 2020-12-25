@@ -44,4 +44,8 @@ Los detalles para el entrenamiento de la red neuronal pueden encontrarse en el s
 
 ### Alternativa N°2. Reconocimiento de gestos y posturas utilizando Open Pose
 
-  
+Se propone modificar el algoritmo Open Pose para su funcionamiento con Tensorflow en vez de Caffe, según los repositorios: https://github.com/ildoonet/tf-pose-estimation & https://github.com/tensorlayer/hyperpose; con la misma funcionalidad que el algoritmo Sense descrito anteriormente.
+
+La presente alternativa funcionaría de acuerdo al siguiente diagrama.
+
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/diagrama_open_pose.PNG)
