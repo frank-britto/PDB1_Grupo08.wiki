@@ -50,8 +50,19 @@ La presente alternativa funcionaría de acuerdo al siguiente diagrama.
 
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/diagrama_open_pose.PNG)
 
+**Prueba de concepto: imágenes**
+
 El código utilizado en esta sección puede encontrarse en PDB1_Grupo/Algoritmo/tf-pose-estimation/demo.py. Para familiarizarse con las librerías, se procedió a realizar una prueba de concepto con una foto ('bautista.jpg') y a obtener los *keypoints* como pixeles de la imagen.
 
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/open_pose_proof.PNG)
 
+**Procesamiento de videos**
+
 A continuación, se procedió a procesar un video donde se muestra un ejercicio de rehabilitación. De la guía mencionada anteriormente, se seleccionó el ejercicio "Flexión de hombros con peso ligero". El video utilizado se encuentra en el siguiente [enlace](https://www.youtube.com/watch?v=O6v7A5oIAfY)
+
+[![](http://img.youtube.com/vi/hpHOWhvi6ck/0.jpg)](http://www.youtube.com/watch?v=hpHOWhvi6ck "")
+
+** Diseño de GUI
+
+La siguiente figura detalla los elementos de la GUI que brindará retroalimentación en tiempo real al paciente, de acuerdo a si está realizando los ejercicios físicos de la manera adecuada o no.
+
