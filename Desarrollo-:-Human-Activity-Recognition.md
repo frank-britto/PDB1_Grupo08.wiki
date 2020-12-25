@@ -62,7 +62,7 @@ A continuación, se procedió a procesar un video donde se muestra un ejercicio 
 
 [![](http://img.youtube.com/vi/hpHOWhvi6ck/0.jpg)](http://www.youtube.com/watch?v=hpHOWhvi6ck "")
 
-** Diseño de GUI
+**Diseño de GUI**
 
 La siguiente figura detalla los elementos de la GUI que brindará retroalimentación en tiempo real al paciente, de acuerdo a si está realizando los ejercicios físicos de la manera adecuada o no.
 
