@@ -9,7 +9,7 @@
 * [Marco teórico](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamificaci%C3%B3n-durante-la-actividad-f%C3%ADsica)
 * [Estado del arte](https://github.com/frank-britto/PDB1_Grupo08/wiki/Estado-del-arte:-Human-Activity-Recognition-Algorithm) 
 * [Desarrollo](https://github.com/frank-britto/PDB1_Grupo08/wiki/Desarrollo-:-Human-Activity-Recognition)
-* Pruebas preliminares
+* [Pruebas preliminares](https://github.com/frank-britto/PDB1_Grupo08/wiki/Prueba-preliminares:-Reconocimiento-de-la-actividad-humana)
 
 **Gamificación**
 * [Técnicas de gamificación](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamificaci%C3%B3n-de-la-aplicaci%C3%B3n-m%C3%B3vil)
