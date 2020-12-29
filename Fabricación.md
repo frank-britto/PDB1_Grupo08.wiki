@@ -23,3 +23,10 @@ Se busco un material resistente y ligero en forma de cable que permita ajustar l
 Se utiliza un visor transparente donde se ubica el sensor de sonido LM393 y el termistor NTC301. Se dio forma de tal forma de que al respirar no se genere un vapor que impida la visión del usuario.
 
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/kn6%20(1)%20(1).jpg)
+
+### Diseño final
+
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/20201220_120017.jpg)
+
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/20201220_091337.jpg)
+
