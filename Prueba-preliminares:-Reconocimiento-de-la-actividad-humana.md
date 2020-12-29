@@ -8,11 +8,11 @@ Inicialmente, se planteó extraer los *keypoints* del video de referencia y conv
 
 En este contexto, se propuso almacenar la posición de las demás articulaciones con respecto al pecho que, para este ejercicio en particular, no presenta cambios significativos en sus coordenadas (punto fijo). Además, dicha distancia se ponderó con la probabilidad de que la detección de la articulación haya sido correcta. 
 
-![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/video-6-online-video-cuttercom.gif)
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/bodypart.PNG)
 
 De esta forma, analizando los datos mostrados en la figura anterior (perdón por la calidad!!), se creó un "array de distancias probables respecto al pecho". Se probó el mencionado enfoque y, al mostrarse efectivo para la presente aplicación, se siguió con la elaboración de una GUI preliminar. Los resultados finales se muestran a continuación.
 
-![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/physio_proof.gif)
+![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/demo_final%20(1)%20(1).gif)
 
 Para más detalles, el código completo se encuentra en el presente repositorio.
 
