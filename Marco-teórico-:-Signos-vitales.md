@@ -26,5 +26,5 @@ Como alternativas para la medición de la frecuencia respiratoria, se encuentran
 
 * Respecto al sensor de sonido, se plantea utilizar el sensor de sonido LM393 y ajustar su sensibilidad para la detección del sonido realizado por una espiración. La presente medida se acoplará a los cambios de temperatura medidos por el termistor para estimar con mayor precisión la frecuencia respiratoria.
 
-
+**Actualización:** por pruebas preliminares posteriores, se encontró que el uso del termistor para el presente proyecto no era costo-efectivo por la cantidad y complejidad de filtros analógicos que debían implementarse para obtener una señal fidedigna. Se decidió utilizar únicamente el sensor de sonido con un ajuste manual en su potenciómetro y filtros digitales (ver [Pruebas preliminares](https://github.com/frank-britto/PDB1_Grupo08/wiki/Pruebas-preliminares-:-Signos-vitales))
 
