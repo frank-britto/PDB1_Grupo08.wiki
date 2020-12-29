@@ -13,7 +13,7 @@ Finalmente se decidió utilizar Android Studio para la aplicación para facilita
 
 ### Mock - Up
 
-El diseño de la aplicación se basó en el Mock Up. Para un mejor entendimiento, se recomienda revisar el archivo del repositorio. Si no puede abrirse, también se encuentra en el siguiente enlace. 
+El diseño de la aplicación se basó en el Mock Up. Para un mejor entendimiento, se recomienda revisar el [archivo](https://github.com/frank-britto/PDB1_Grupo08/tree/main/Aplicaci%C3%B3n%20m%C3%B3vil) del repositorio. 
 
 ### Apps para el paciente y el médico
 
