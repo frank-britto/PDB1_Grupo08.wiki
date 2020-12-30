@@ -1,5 +1,3 @@
-## Alternativa N°1: Sense
-
 ## Alternativa N°2: Open Pose
 
 ### Obtención de los keypoints
