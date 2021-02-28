@@ -1,5 +1,5 @@
-**Variables fisiológicas**
-* [Marco teórico](https://github.com/frank-britto/PDB1_Grupo08/wiki/Marco-te%C3%B3rico-:-Signos-vitales)
+**Hardware module: vital signs**
+* [Theoretical framework](https://github.com/frank-britto/PDB1_Grupo08/wiki/Marco-te%C3%B3rico-:-Signos-vitales)
 * [Diseño](https://github.com/frank-britto/PDB1_Grupo08/wiki/Dise%C3%B1o:-Hardware)
 * [Lista de materiales](https://github.com/frank-britto/PDB1_Grupo08/wiki/Lista-de-materiales)
 * [Fabricación](https://github.com/frank-britto/PDB1_Grupo08/wiki/Fabricaci%C3%B3n)
