@@ -21,7 +21,7 @@ More information in their website: https://www.physiotools.com/#
 
 ### Physio Pose
 
-Tool developed with the objective of generating a virtual assistant during physiotherapy. It is based on the publication of [Schenider, et al] (https://arxiv.org/abs/1906.12171) (2019), in which the recognition of gestures in videos is detailed through the use of key points of the human body and a [DTW algorithm] (https://www.youtube.com/watch?v=_K1OsqCicBY). It presents the following applications within its interface:
+Tool developed with the objective of generating a virtual assistant during physiotherapy. It is based on the publication of [Schenider, et al](https://arxiv.org/abs/1906.12171) (2019), in which the recognition of gestures in videos is detailed through the use of key points of the human body and a [DTW algorithm](https://www.youtube.com/watch?v=_K1OsqCicBY). It presents the following applications within its interface:
 * 2D real-time analysis of the execution of physical exercises (a test video is shown below)
 * Creation of a 3D image from the patient's 2D video (still in development)
 * Compare the degree of similarity between two videos
@@ -33,7 +33,7 @@ For more information: https://github.com/samkit-jain/physio-pose
 
 ### AlignAI
 
-Mobile application developed during the hackathon [Hack Western 7] (https://hack-western-7.devpost.com/) developed in November, 2020. It uses an estimation model developed in Tensorflow to determine if the user is performing correctly determined exercise based on the pose you adopt. Generally speaking, it compares a reference pose (exercise performed correctly) and compares it with the data received from the cell phone camera in real time. The operation can be observed below.
+Mobile application developed during the hackathon [Hack Western 7](https://hack-western-7.devpost.com/) developed in November, 2020. It uses an estimation model developed in Tensorflow to determine if the user is performing correctly determined exercise based on the pose you adopt. Generally speaking, it compares a reference pose (exercise performed correctly) and compares it with the data received from the cell phone camera in real time. The operation can be observed below.
 
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/alignAI.gif)
 
