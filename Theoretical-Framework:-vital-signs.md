@@ -10,7 +10,9 @@ The physical principle behind the conventional pulse oximeter is [photoplethysmo
 
 The following images exemplify the module that will be developed in the presente project.
 
+
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/ear_oximeter.PNG)
+
 
 ##### Earlobe pulse oximeter. Images recover from https://www.hackster.io/aditi/aditi-affordable-diagnostic-thermal-incubator-236ef5 (left), http://shavini.georgetown.domains/pulseoxi.html / https://pexdesign.de/en/pulse-oximeter-en/ (right)
 
