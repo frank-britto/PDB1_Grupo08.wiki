@@ -37,5 +37,5 @@ Mobile application developed during the hackathon [Hack Western 7](https://hack-
 
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/alignAI.gif)
 
-The full operation of the app can be found in the following [link](https://www.youtube.com/watch?v=qTkxSWIwJk8&feature=youtu.be)
+The full operation of the app can be found in the following link: https://www.youtube.com/watch?v=qTkxSWIwJk8&feature=youtu.be
 
