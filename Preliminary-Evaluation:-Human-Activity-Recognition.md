@@ -1,4 +1,13 @@
-## Alternativa N°2: Open Pose
+## Alternative N°1: Sense
+
+The first proposal was dismiss due to the following reasons:
+* The algorithm does not provide a visual feedback
+* The created databases were too small for training the algorithm
+* Deadline for the final presentation
+
+**Note:** we encourage you to give it a try! Sense applies and end-to-end approach that captures some temporal features that common human pose estimation models don´t. For more information, check TwentyBN articles in Medium.
+
+## Alternative N°2: Open Pose 
 
 ### Obtención de los keypoints
 
