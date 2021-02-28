@@ -5,8 +5,8 @@
 * [Fabricación](https://github.com/frank-britto/PDB1_Grupo08/wiki/Fabricaci%C3%B3n)
 * [Preliminary evaluation](https://github.com/frank-britto/PDB1_Grupo08/wiki/Preliminary-Evaluation)
 
-**Sistema de reconocimiento de la actividad física**
-* [Marco teórico](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamificaci%C3%B3n-durante-la-actividad-f%C3%ADsica)
+**Human pose estimation model**
+* [Theoretical framework](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamificaci%C3%B3n-durante-la-actividad-f%C3%ADsica)
 * [Estado del arte](https://github.com/frank-britto/PDB1_Grupo08/wiki/Estado-del-arte:-Human-Activity-Recognition-Algorithm) 
 * [Desarrollo](https://github.com/frank-britto/PDB1_Grupo08/wiki/Desarrollo-:-Human-Activity-Recognition)
 * [Pruebas preliminares](https://github.com/frank-britto/PDB1_Grupo08/wiki/Prueba-preliminares:-Reconocimiento-de-la-actividad-humana)
