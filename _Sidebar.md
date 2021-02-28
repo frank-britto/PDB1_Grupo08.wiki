@@ -1,5 +1,5 @@
 **Hardware module: vital signs**
-* [Theoretical framework](https://github.com/frank-britto/PDB1_Grupo08/wiki/Marco-te%C3%B3rico-:-Signos-vitales)
+* [Theoretical framework](https://github.com/frank-britto/PDB1_Grupo08/wiki/Theoretical-Framework:-vital-signs)
 * [Diseño](https://github.com/frank-britto/PDB1_Grupo08/wiki/Dise%C3%B1o:-Hardware)
 * [Lista de materiales](https://github.com/frank-britto/PDB1_Grupo08/wiki/Lista-de-materiales)
 * [Fabricación](https://github.com/frank-britto/PDB1_Grupo08/wiki/Fabricaci%C3%B3n)
