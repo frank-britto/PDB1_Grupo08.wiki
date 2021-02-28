@@ -14,7 +14,7 @@ After this initial test, we used a [103 Series NTC Thermistor](https://www.murat
 
 #### Respiratory rate: sound sensor
 
-**(old)** To estimate the respiratory rate, the Arduino code seek for a "match" between the detection of sound from the LM393 and the increase in temperature captured by the thermistor. In this way, we can detect the patient´s exhalation.
+To estimate the respiratory rate, the Arduino code seek for a "match" between the detection of sound from the LM393 and the increase in temperature captured by the thermistor. In this way, we can detect the patient´s exhalation.
 
 As a proof of concept, we install the LM393 to a pin in GND, one to the Arduino UNO energy source and one in a digital pin. The signal sound was read as *HIGH* when sound is detected and *LOW* if its is not detected. We adjust the potentiometer integrated in the sensor (trial and error) until the exhalation sound´s frequency was detected.
 
