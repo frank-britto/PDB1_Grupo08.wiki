@@ -1,24 +1,25 @@
-### Comparación del estado del arte
-|   Algoritmo  |   Ventaja  |  Desventaja   |     
+### State of the art analysis
+|   Algorithm  |   Advantage  |  Disadvantage   |     
 |  ---   | ---    | ---    |  
-|  Sense   |  Posibilidad de personalización gracias a su modelo pre entrenado. Open source. Latencia mínima  |  Algoritmo de "fitness tracking": no está optimizado para ejercicios de rehabilitación  |     
-|   AlignAI  |  Retroalimentación en tiempo real por colores. Latencia mínima   |   Código fuente no disponible  |     
-|   Physio Pose  |  Permite comparar dos videos. Optimizado para un ejercicio de rehabilitación en particular: **extensión de rodilla** (sentado)  |  No está optimizado para su uso en tiempo real. Latencia moderada   |     
-|   Physiotools  |  Videos diseñados para su fácil entendimiento, para que el paciente pueda seguirlos. La interfaz es *user-friendly*   |  Software de paga. La interacción con el paciente es unilateral (i.e) el paciente solo observa el video. La retroalimentación depende del fisioterapeuta presente en la sesión   |   
+|  Sense   |  Possibility of customization thanks to its pre-trained model. Open source. Minimal latency  |  "Fitness tracking" algorithm: not optimized for rehabilitation exercises  |     
+|   AlignAI  |  Real-time color feedback. Minimal latency   |   Source code not available  |     
+|   Physio Pose  |  Allows the comparison of two videos. Optimized for a particular rehabilitation exercise: ** knee extension ** (seated)  |  It is not optimized for real-time use. Moderate latency   |     
+|   Physiotools  |  Videos designed for easy understanding, so that the patient can follow them. The interface is * user-friendly *   |  Paid software. Interaction with the patient is unilateral (i.e) the patient only watches the video. Feedback depends on the physiotherapist present in the session   |   
 
-### Alternativa N°1. Adaptación del algoritmo Sense
+### Alternative N°1. Modification of Sense algorithm
 
-Se propone aprovechar el modelo pre entrenado que ofrece el algoritmo Sense para entrenar un módulo similar que sea capaz de reconocer los ejercicios que realiza el paciente y determinar la similitud que existe respecto a un video de referencia. Dicho video sería la correcta ejecución del ejercicio, previamente aprobado por el fisioterapista, o enviado por el mismo.
+We propose to take advantage of the pre-trained model offered by the Sense algorithm to train a similar module that is capable of recognizing the exercises performed by the patient and determining the similarity that exists with respect to a reference video. That video corresponds to the correct execution of the exercise; a video previously approved by the physiotherapist, or sent by him or her.
 
-La presente alternativa funcionaría de acuerdo al siguiente diagrama.
+The present alternative would work according to the following diagram.
 
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/Alternativa%201.PNG)
 
-En el repositorio de [Sense](https://github.com/TwentyBN/sense) se encuentra dos aplicaciones de la red neuronales diseñadas para dispositivos iOS. Por tanto, comenzamos revisando si alguna de dichas aplicaciones contenía al menos un ejercicio presente en la guía de rehabilitación física en la que se basa el presente proyecto (ver [aquí](https://www.researchgate.net/publication/342313532_Protocolos_y_Recomendaciones_de_Medicina_Fisica_y_Rehabilitacion_para_Pacientes_con_COVID-19)). Revisando en [video de prueba](https://drive.google.com/file/d/1f1y0wg7Y1kpSBwKSEFx1TDoD5lGA8DtQ/view) que se encuentra en el repositorio, no se encontró coincidencia. Por lo tanto, se decidió aprovechar el modelo pre entrenado que presenta Sense y utilizar videos de Youtube, Vimeo y videos grabados por los integrantes, previamente aprobados por los especialistas en rehabilitación que asesoraron este proyecto, para generar una aplicación que identifique si el usuario está realizando de manera correcta o no los ejercicios físicos de acuerdo a su rutina.
+In the [Sense](https://github.com/TwentyBN/sense) repository you will find two neural network applications designed for iOS devices. Therefore, we started by reviewing whether any of these applications contained at least one exercise present in the physical rehabilitation guide on which this project is based (see [here](https://www.researchgate.net/publication/342313532_Protocolos_y_Recomendaciones_de_Medicina_Fisica_y_Rehabilitacion_para_Pacientes_con_COVID 19)). After watching this [test video](https://drive.google.com/file/d/1f1y0wg7Y1kpSBwKSEFx1TDoD5lGA8DtQ/view) found in the repository, we didn´t find a coincidence. Therefore, we decided to take advantage
+of the pre-trained model presented by Sense and use videos from YouTube, Vimeo and videos recorded by the members of the team, to generate an application that identifies if the user is performing the physical exercises correctly or not according to your routine.  
 
-**Elección y pre procesamiento de los videos**
+**Filtering y pre processing of the videos**
 
-De la guía de rehabilitación física de pacientes post COVID-19 mencionada anteriormente, se seleccionaron los siguientes ejercicios para las pruebas preliminares del algoritmo.
+From the physical rehabilitation guide for post COVID-19 patients mentioned before, we selected the following exercises for a preliminary test of the algorithm.
 
 ![](https://github.com/frank-britto/PDB1_Grupo08/blob/main/Im%C3%A1genes/ejercicios_prueba_concepto.PNG)
 
