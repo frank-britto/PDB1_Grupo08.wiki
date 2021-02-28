@@ -3,7 +3,7 @@
 * [Hardware design](https://github.com/frank-britto/PDB1_Grupo08/wiki/Hardware-Design)
 * [Bill of materials](https://github.com/frank-britto/PDB1_Grupo08/wiki/Bill-of-materials)
 * [Fabricación](https://github.com/frank-britto/PDB1_Grupo08/wiki/Fabricaci%C3%B3n)
-* [Pruebas preliminares](https://github.com/frank-britto/PDB1_Grupo08/wiki/Pruebas-preliminares-:-Signos-vitales)
+* [Preliminary evaluation](https://github.com/frank-britto/PDB1_Grupo08/wiki/Preliminary-Evaluation)
 
 **Sistema de reconocimiento de la actividad física**
 * [Marco teórico](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamificaci%C3%B3n-durante-la-actividad-f%C3%ADsica)
