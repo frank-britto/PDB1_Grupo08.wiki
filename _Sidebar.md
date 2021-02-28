@@ -7,7 +7,7 @@
 
 **Human pose estimation model**
 * [Theoretical framework](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamification-during-physical-activity)
-* [Estado del arte](https://github.com/frank-britto/PDB1_Grupo08/wiki/Estado-del-arte:-Human-Activity-Recognition-Algorithm) 
+* [State of the art](https://github.com/frank-britto/PDB1_Grupo08/wiki/State-of-the-art:-Human-Activity-Recognition-Algorithm) 
 * [Desarrollo](https://github.com/frank-britto/PDB1_Grupo08/wiki/Desarrollo-:-Human-Activity-Recognition)
 * [Pruebas preliminares](https://github.com/frank-britto/PDB1_Grupo08/wiki/Prueba-preliminares:-Reconocimiento-de-la-actividad-humana)
 
