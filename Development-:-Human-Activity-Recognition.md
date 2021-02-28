@@ -59,7 +59,7 @@ The code used in this section can be found in PDB1_Group / Algorithm / tf-pose-e
 
 **Video processing**
 
-Next, a video was processed showing a rehabilitation exercise. From the above mentioned guide, the exercise "Light Weight Shoulder Curl" was selected. The video used is in the following [link] (https://www.youtube.com/watch?v=O6v7A5oIAfY)
+Next, a video was processed showing a rehabilitation exercise. From the above mentioned guide, the exercise "Light Weight Shoulder Curl" was selected. The video used is in the following [link](https://www.youtube.com/watch?v=O6v7A5oIAfY)
 
 [![](http://img.youtube.com/vi/hpHOWhvi6ck/0.jpg)](http://www.youtube.com/watch?v=hpHOWhvi6ck "")
 
