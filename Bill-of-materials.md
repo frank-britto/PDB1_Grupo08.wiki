@@ -1,6 +1,4 @@
-A continuación se detalla la lista de materiales junto al precio al cual fue adquirido
-
-**Componentes electrónicos**
+**Electronic components**
 |    Componente      |     Precio  (s/.)    |      Cantidad       |
 |   ---       |    ---       |    ---        |
 |     Módulo TP4056 (entrada microUSB)         |     4      |          1        |
@@ -19,7 +17,7 @@ A continuación se detalla la lista de materiales junto al precio al cual fue ad
 |      Cables        |     4      |        1          |
 |       Paquete de resistencias       |     1      |         2         |
 
-**Materiales para el *case***
+**Materials for the *case***
 |      Material        |    Precio (s/.)       |         Cantidad         |
 |     ---         |     ---      |         ---         |
 |       Cobre flexible con recubrimiento aislante       |     5      |   1               |
