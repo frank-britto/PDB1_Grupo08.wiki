@@ -16,7 +16,7 @@
 * [Psychological assessment](https://github.com/frank-britto/PDB1_Grupo08/wiki/Psychological-Assessment)
 
 **Android app**
-* [App development](https://github.com/frank-britto/PDB1_Grupo08/wiki/Dise%C3%B1o-de-la-aplicaci%C3%B3n-m%C3%B3vil)
+* [App Design](https://github.com/frank-britto/PDB1_Grupo08/wiki/App-Design)
 * [Database](https://github.com/frank-britto/PDB1_Grupo08/wiki/Base-de-datos)
 
 **Future research**
