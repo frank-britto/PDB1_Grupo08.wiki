@@ -13,12 +13,14 @@
 
 **Gamification protocol**
 * [Gamification techniques](https://github.com/frank-britto/PDB1_Grupo08/wiki/App-Gamification)
-* [Psychological assessment](https://github.com/frank-britto/PDB1_Grupo08/wiki/Cuestionario-psicol%C3%B3gico)
+* [Psychological assessment](https://github.com/frank-britto/PDB1_Grupo08/wiki/Psychological-Assessment)
 
+**Android app**
+* [App development](https://github.com/frank-britto/PDB1_Grupo08/wiki/Dise%C3%B1o-de-la-aplicaci%C3%B3n-m%C3%B3vil)
+* [Database](https://github.com/frank-britto/PDB1_Grupo08/wiki/Base-de-datos)
 
-**Aplicación móvil**
-* [Desarrollo de la app](https://github.com/frank-britto/PDB1_Grupo08/wiki/Dise%C3%B1o-de-la-aplicaci%C3%B3n-m%C3%B3vil)
-* [Base de datos](https://github.com/frank-britto/PDB1_Grupo08/wiki/Base-de-datos)
+**Future research**
+* IEEE HAC/ SIGHT Projects Call for Proposals Focused on COVID-19 Response
 
 
 
