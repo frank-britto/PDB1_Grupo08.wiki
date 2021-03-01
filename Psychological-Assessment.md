@@ -2,7 +2,7 @@
 
 Repeating a questionnaire at specific intervals (e.g. follow-up questionnaires) on a * smartphone * when those questionnaires are not optimized for this platform (smartphones or similar) generates loss of continuity, or errors in data capture. Therefore, the design of questionnaires must be optimized in terms of efficiency and understanding by the patient.
 
-A systematic review on [heuristic] design (https://es.wikipedia.org/wiki/Heur%C3%ADstica) for questionnaires for * smartphones * determined 5 general principles to create effective questionnaires. These principles are listed below:
+A systematic review on [heuristic](https://es.wikipedia.org/wiki/Heur%C3%ADstica) design  for questionnaires for * smartphones * determined 5 general principles to create effective questionnaires. These principles are listed below:
 * ** Readability: ** the text must be large enough to facilitate reading
 * ** Ease of selection: ** Touch targets must be large enough to be touched accurately
 * ** Full page visibility: ** All content must fit the width of the screen to be viewable without horizontal scrolling
