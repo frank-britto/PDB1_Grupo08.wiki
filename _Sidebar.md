@@ -11,9 +11,9 @@
 * [Development](https://github.com/frank-britto/PDB1_Grupo08/wiki/Development-:-Human-Activity-Recognition)
 * [Preliminary evaluation](https://github.com/frank-britto/PDB1_Grupo08/wiki/Preliminary-Evaluation:-Human-Activity-Recognition)
 
-**Gamificación**
-* [Técnicas de gamificación](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamificaci%C3%B3n-de-la-aplicaci%C3%B3n-m%C3%B3vil)
-* [Cuestionario psicológico](https://github.com/frank-britto/PDB1_Grupo08/wiki/Cuestionario-psicol%C3%B3gico)
+**Gamification protocol**
+* [Gamification techniques](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamificaci%C3%B3n-de-la-aplicaci%C3%B3n-m%C3%B3vil)
+* [Psychological assessment](https://github.com/frank-britto/PDB1_Grupo08/wiki/Cuestionario-psicol%C3%B3gico)
 
 
 **Aplicación móvil**
