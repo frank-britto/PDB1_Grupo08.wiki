@@ -17,7 +17,7 @@
 
 **Android app**
 * [App Design](https://github.com/frank-britto/PDB1_Grupo08/wiki/App-Design)
-* [Database](https://github.com/frank-britto/PDB1_Grupo08/wiki/Base-de-datos)
+* [Database](https://github.com/frank-britto/PDB1_Grupo08/wiki/Database)
 
 **Future research**
 * IEEE HAC/ SIGHT Projects Call for Proposals Focused on COVID-19 Response
