@@ -11,8 +11,7 @@ Due to preliminary user-experience surveys with a focus groups, as well as recom
 
 #### Gamification protocol
 
-The project has a gamification protocol based on points, badgets and interactive dashboards. For future research, we will address improvement of adherence by implementing simple serious games in the app.
-
+The project has a gamification protocol based on points, badgets and interactive dashboards. For future research, we will address improvement of adherence by implementing simple serious games in the app, particularly for the Borg Scale and psychological assessments.
 #### Software development
 
 The deep learning approach for discerning if the patient is executing correctly his or her exercises wouldn´t be considered for the future development of the project, but as a project on its own, looking for clinical validation of this kind of algorithms. As a replacement, we will address the need of patient´s to know if they are doing correctly their exercises with guide videos, approved or recorded by the physiotherapist, due to recommendations of rehabilitation specialists and considering the target audience of the project: ambulatory post ICU COVID-19 patients in middle adulthood. Moreover, the Android app will be design again, considering the possible inclusion of serious games and/or complementary functionalities such as exercise reminders, chat-based new channel of communication, developing of a community to address social interaction needs, among others.
