@@ -12,7 +12,7 @@
 * [Preliminary evaluation](https://github.com/frank-britto/PDB1_Grupo08/wiki/Preliminary-Evaluation:-Human-Activity-Recognition)
 
 **Gamification protocol**
-* [Gamification techniques](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamificaci%C3%B3n-de-la-aplicaci%C3%B3n-m%C3%B3vil)
+* [Gamification techniques](https://github.com/frank-britto/PDB1_Grupo08/wiki/App-Gamification)
 * [Psychological assessment](https://github.com/frank-britto/PDB1_Grupo08/wiki/Cuestionario-psicol%C3%B3gico)
 
 
