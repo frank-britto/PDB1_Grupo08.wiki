@@ -25,3 +25,5 @@ The following video summarizes the patient interface.
 
 The following video summarizes the physician interface.
 
+[![](http://img.youtube.com/vi/G8BwEjzebno/0.jpg)](http://www.youtube.com/watch?v=G8BwEjzebno "")
+
