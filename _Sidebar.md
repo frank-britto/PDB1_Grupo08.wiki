@@ -20,7 +20,7 @@
 * [Database](https://github.com/frank-britto/PDB1_Grupo08/wiki/Database)
 
 **Future research**
-* IEEE HAC/ SIGHT Projects Call for Proposals Focused on COVID-19 Response
+* [IEEE HAC/ SIGHT Projects Call for Proposals Focused on COVID-19 Response](https://github.com/frank-britto/PDB1_Grupo08/wiki/Call-for-Proposals-Focused-on-COVID-19-Response)
 
 
 
