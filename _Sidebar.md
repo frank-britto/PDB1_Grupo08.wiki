@@ -9,7 +9,7 @@
 * [Theoretical framework](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamification-during-physical-activity)
 * [State of the art](https://github.com/frank-britto/PDB1_Grupo08/wiki/State-of-the-art:-Human-Activity-Recognition-Algorithm) 
 * [Development](https://github.com/frank-britto/PDB1_Grupo08/wiki/Development-:-Human-Activity-Recognition)
-* [Pruebas preliminares](https://github.com/frank-britto/PDB1_Grupo08/wiki/Prueba-preliminares:-Reconocimiento-de-la-actividad-humana)
+* [Preliminary evaluation](https://github.com/frank-britto/PDB1_Grupo08/wiki/Preliminary-Evaluation:-Human-Activity-Recognition)
 
 **Gamificación**
 * [Técnicas de gamificación](https://github.com/frank-britto/PDB1_Grupo08/wiki/Gamificaci%C3%B3n-de-la-aplicaci%C3%B3n-m%C3%B3vil)
